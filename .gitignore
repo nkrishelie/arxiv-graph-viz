@@ -1,5 +1,6 @@
 # Зависимости и системные файлы
 node_modules/
+.continue/
 .DS_Store
 dist/
 build/
